@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #e07b39;
+    --primary-d: #c4612a;
+    --bg: #fdf6ee;
+    --card: #ffffff;
+    --text: #2d2d2d;
+    --muted: #777;
+    --border: #e4d5c3;
+    --success: #2e7d32;
+    --error: #c62828;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background: var(--primary);
+    color: #fff;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    height: 60px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.2);
+}
+
+header .logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-right: auto;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 6px 18px;
+    border-radius: 20px;
+}
+
+header nav a:hover {
+    background: rgba(255,255,255,.2);
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-left: auto;
+}
+
+.btn-logout {
+    background: rgba(255,255,255,.2);
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 14px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,.4);
+}
+
+/* Contenido principal */
+main {
+    max-width: 860px;
+    margin: 2.5rem auto;
+    padding: 0 1.2rem;
+}
+
+h1 {
+    font-size: 1.7rem;
+    color: var(--primary-d);
+    margin-bottom: 1rem;
+}
+
+/* Alertas */
+.alert {
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.alert-ok {
+    background: #e8f5e9;
+    color: var(--success);
+}
+
+.alert-err {
+    background: #ffebee;
+    color: var(--error);
+}
+
+/* Tarjetas */
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: var(--primary);
+    color: #fff;
+}
+
+thead th {
+    padding: 13px 20px;
+    text-align: left;
+}
+
+tbody tr {
+    border-bottom: 1px solid var(--border);
+}
+
+tbody td {
+    padding: 13px 20px;
+}
+
+/* Badges para dificultades */
+.badge-facil {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 3px 14px;
+    border-radius: 20px;
+    font-size: .8rem;
+}
+
+.badge-normal {
+    background: #e3f2fd;
+    color: #1565c0;
+    padding: 3px 14px;
+    border-radius: 20px;
+    font-size: .8rem;
+}
+
+.badge-dificil {
+    background: #ffebee;
+    color: #b71c1c;
+    padding: 3px 14px;
+    border-radius: 20px;
+    font-size: .8rem;
+}
+
+/* Estado vacío */
+.empty {
+    text-align: center;
+    padding: 3rem;
+    color: var(--muted);
+}
+
+.empty a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* Formularios */
+form {
+    padding: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: .3rem;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.btn {
+    width: 100%;
+    padding: 11px;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: var(--primary-d);
+}
+
+/* Login */
+body.login-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.login-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 2.5rem;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-card h1 {
+    margin-bottom: .5rem;
+}
+
+.login-hint {
+    margin-top: 1rem;
+    color: var(--muted);
+    font-size: .9rem;
+}

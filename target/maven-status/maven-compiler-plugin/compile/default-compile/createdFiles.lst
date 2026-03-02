@@ -1,0 +1,10 @@
+com\recetas\RecetasApplication.class
+com\recetas\entity\Receta.class
+com\recetas\controller\LoginController.class
+com\recetas\controller\RecetaController.class
+com\recetas\repository\RecetaRepository.class
+com\recetas\repository\DificultadRepository.class
+com\recetas\service\RecetaService.class
+com\recetas\config\WebConfig.class
+com\recetas\entity\Dificultad.class
+com\recetas\config\SecurityConfig.class
